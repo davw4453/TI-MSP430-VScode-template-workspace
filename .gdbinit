@@ -1,7 +1,3 @@
-# GDB init for MSP430 project
-# Adjust the ELF path if you build to a different folder/name
-file /home/david/Documents/CCSUlocal/CET453/Labs/template_asm_c_final/build/program-debug.elf
-
 set disassemble-next-line on
 set print pretty on
 set confirm off

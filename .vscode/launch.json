@@ -15,6 +15,9 @@
             "miDebuggerPath": "/usr/ti/msp430-gcc/bin/msp430-elf-gdb",
             "setupCommands": [
                 {
+                    "text": "file ${workspaceFolder}/build/program-debug.elf"
+                },
+                {
                     "text": "source ${workspaceFolder}/.gdbinit"
                 }
             ],
